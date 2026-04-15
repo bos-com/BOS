@@ -3,11 +3,12 @@
 BOS (Bugema Operating System) the internet OS! Free, Open Source, Self hostable
 
 
+
 \# BOS (Bugema Operating System)
 
 
 
-BOS is the \*\*Internet Operating System\*\* developed by the Bugema Open Source Community.  
+BOS is the \*\*Internet Operating System\*\* developed by the Bugema Open Source Community.
 
 It is free, open source, and self-hostable, designed to empower communities with digital tools.
 
@@ -19,7 +20,7 @@ It is free, open source, and self-hostable, designed to empower communities with
 
 \## 🌍 Overview
 
-BOS aims to provide a lightweight, community-driven operating system for internet-based applications.  
+BOS aims to provide a lightweight, community-driven operating system for internet-based applications.
 
 It focuses on accessibility, collaboration, and open innovation.
 
