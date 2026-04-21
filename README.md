@@ -18,24 +18,19 @@ Clone the repository
 git clone https://github.com/your-username/bos.git
 cd bos
 
-Install dependencies
-
+<!-- Install dependencies -->
 npm install
 
-Set up environment variables
-
+<!-- Set up environment variables -->
 Create a .env file in the root directory and add:
-
 PORT=3000
 API_TOKEN=your_secret_token
 
-Start the server
-
+<!-- Start the server -->
 npm start
 ✅ Verify Setup
 
-Open your browser or run:
-
+<!-- Open your browser or run: -->
 curl http://localhost:3000/api/status
 
 You should receive a response indicating the system is running.
