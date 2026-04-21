@@ -1,6 +1,45 @@
 # BOS
 BOS (Bugema Operating System) the internet OS! Free, Open Source, Self hostable
 
+Setup Instructions 
+
+Follow these steps to set up and run BOS (Bugema Operating System) locally.
+
+📋 Prerequisites
+
+Ensure you have the following installed:
+Node.js (v16 or higher)
+Git
+npm (comes with Node.js)
+
+📥 Installation
+
+Clone the repository
+git clone https://github.com/your-username/bos.git
+cd bos
+
+Install dependencies
+
+npm install
+
+Set up environment variables
+
+Create a .env file in the root directory and add:
+
+PORT=3000
+API_TOKEN=your_secret_token
+
+Start the server
+
+npm start
+✅ Verify Setup
+
+Open your browser or run:
+
+curl http://localhost:3000/api/status
+
+You should receive a response indicating the system is running.
+
 📡 API Documentation
 
 This section provides an overview of available API endpoints in BOS and how to interact with them.
