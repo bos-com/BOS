@@ -1,0 +1,7 @@
+*.log
+.env
+node_modules/
+vendor/
+.idea/
+.vscode/
+__pycache__/
